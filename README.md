@@ -1,5 +1,5 @@
 <a href="https://clabstudiomilano.com/en/">
-  <img src="assets/banner.gif" alt="c.lab studio: felt Mel waves hello while Calì the cat, on her head, looks unimpressed" width="100%" />
+  <img src="assets/banner.webp" alt="c.lab studio: felt Mel waves hello while Calì the cat, on her head, looks unimpressed" width="100%" />
 </a>
 
 <p align="center">
