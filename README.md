@@ -2,38 +2,57 @@
   <img src="assets/banner.jpg" alt="c.lab studio, Melania's portfolio: felt Mel in a striped sweater with Calì the cat on her head" width="100%" />
 </a>
 
-## Hi, I'm Melania
+<p align="center">
+  <img src="assets/terminal.svg" alt="whoami: a designer who builds what she draws" width="100%" />
+</p>
+
+<p align="center">
+  <a href="https://clabstudiomilano.com/en/"><img src="https://img.shields.io/badge/step_into_my_room-clabstudiomilano.com-F25AA6?style=for-the-badge&labelColor=16130F" alt="Portfolio" /></a>
+  <a href="https://www.youtube.com/@c.labstudio.milano"><img src="https://img.shields.io/badge/watch-Rifatto-FFC21A?style=for-the-badge&logo=youtube&logoColor=white&labelColor=16130F" alt="YouTube" /></a>
+  <a href="https://calendly.com/melrizzuto4/30min"><img src="https://img.shields.io/badge/book-30_min_call-2F4BFF?style=for-the-badge&labelColor=16130F" alt="Book a call" /></a>
+</p>
+
+## Hi, I'm Melania 👋
 
 **Junior Product Engineer at [Witailer](https://www.witailer.com/).** I design AI-powered digital tools and then I build them, from the first sketch to the last line of code. Based in Milan.
 
-I got here the long way. From 2016 to 2023 I worked in visual merchandising for H&M and Primark: shop windows in Bari, then in Calabria (employee of the year in 2022), then visual merchandiser manager in Milan. That's where I learned what makes people stop and look. Then came product design, 3D at IED, UX/UI at Talent Garden and full-stack development at Boolean. Today I use the same eye on software.
+For seven years I set up shops for H&M and Primark: I decided where everything went, which way people would walk and what they would see first. That is experience design, just with mannequins. Then came product design, 3D, UX/UI and code. I didn't start from zero: I brought it all with me.
 
-**→ [Step into my room](https://clabstudiomilano.com/en/)**: my portfolio is a hand-drawn room you explore by scrolling. The case studies are in the folders on the desk, and Calì the cat is never far away.
+<img src="assets/path.svg" alt="My path, 2016 to 2026" width="100%" />
 
-### What I make
+### Right now
 
-- Websites
-- Digital platforms and internal tools
-- AI tools, from idea to code
-- Prototypes you can click
-
-Got a project unlike any other? [Write to me](mailto:melrizzuto4@gmail.com) or [book a 30-minute call](https://calendly.com/melrizzuto4/30min).
+- 🏢 Designing and building AI tools at **Witailer**
+- 🐷 Growing **[oinkonto](https://oinkonto.com)**, my app for Italian freelancers
+- 🎬 Redoing famous brands in one evening on **[Rifatto](https://www.youtube.com/@c.labstudio.milano)**
+- 🧪 Testing what happens when an app opens *inside* the AI chat
+- 🐈 Taking orders from Calì, my cat and boss
 
 ### My own products
 
 | Project | What it is | Links |
 | --- | --- | --- |
-| **oinkonto** | For Italian freelancers: it reads your invoices from Fatture in Cloud, sets aside taxes and contributions, and tells you how much you can really spend. Free. | [Live](https://oinkonto.com) · code is private |
+| 🐷 **oinkonto** | For Italian freelancers: it reads your invoices, sets aside taxes and contributions, and tells you how much you can really spend. Free. | [Live](https://oinkonto.com) · code is private |
 
 ### Rifatto: brand redesigns
 
-My YouTube series: I take a real brand and redo its identity, website or product in one evening. Unofficial concepts, not affiliated with the brands.
+My YouTube series: I take a real brand and redo its identity, website or product in one evening.
 
-| Brand | What I redid | Watch |
-| --- | --- | --- |
-| **Amarelli** | The liquorice website rethought around its historic tins, with a new brand book | [Rifatto ep. 04](https://www.youtube.com/watch?v=27sJOpFCa8k) |
-| **Callipo** | Website and brand redesigned from scratch | [Rifatto ep. 03](https://www.youtube.com/watch?v=L_usPzazND4) |
-| **TikTok · Tako** | TikTok's AI assistant redone with Claude, from idea to working prototype | [Video](https://www.youtube.com/watch?v=4nRnSIMj6x0) |
+<table>
+  <tr>
+    <td width="33%" align="center"><a href="https://www.youtube.com/watch?v=27sJOpFCa8k"><img src="https://img.youtube.com/vi/27sJOpFCa8k/hqdefault.jpg" alt="Rifatto ep. 04: Amarelli" width="100%" /></a><br /><b>Amarelli</b><br /><sub>The liquorice website rethought around its historic tins</sub></td>
+    <td width="33%" align="center"><a href="https://www.youtube.com/watch?v=L_usPzazND4"><img src="https://img.youtube.com/vi/L_usPzazND4/hqdefault.jpg" alt="Rifatto ep. 03: Callipo" width="100%" /></a><br /><b>Callipo</b><br /><sub>Website and brand redesigned from scratch</sub></td>
+    <td width="33%" align="center"><a href="https://www.youtube.com/watch?v=4nRnSIMj6x0"><img src="https://img.youtube.com/vi/4nRnSIMj6x0/hqdefault.jpg" alt="TikTok · Tako redone with Claude" width="100%" /></a><br /><b>TikTok · Tako</b><br /><sub>TikTok's AI assistant redone with Claude, idea to prototype</sub></td>
+  </tr>
+</table>
+
+<sub>Unofficial concepts, not affiliated with the brands.</sub>
+
+### R&D
+
+| Experiment | What it is |
+| --- | --- |
+| 🛍️ **Androne**, a 3D shop inside the chat | An MCP App: ask Claude for an outfit and, instead of a list, a 3D boutique opens in the chat. The mannequin takes your hair and shape, suggests your size and changes the garment as you type. Prototype: brand, clothes and prices are made up. |
 
 ### At Witailer
 
@@ -60,11 +79,14 @@ From the academy: **Spotify Mood**, mood-based music discovery ([case study](htt
 
 ### What I work with
 
-**Design and build:** Claude Code, Claude Design, Claude Motion, HyperFrames, Higgsfield, Blender
+<p>
+  <img src="https://skillicons.dev/icons?i=ts,js,react,nextjs,vue,nuxtjs,nodejs,express,mysql,supabase,tailwind,blender&theme=light" alt="TypeScript, JavaScript, React, Next.js, Vue, Nuxt, Node.js, Express, MySQL, Supabase, Tailwind, Blender" />
+</p>
 
-**Code:** TypeScript, JavaScript, React, Next.js, Vue, Nuxt, Node.js, Express, MySQL, Supabase, Tailwind
+**With AI:** Claude Code, Claude Design, Claude Motion, HyperFrames, Higgsfield
 
-### Education
+<details>
+<summary><b>Education</b></summary>
 
 - **Product Design**, BA, Università Mercatorum (graduated February 2026). Thesis on locus of control and immersive UX in spatial computing
 - **UI Design Master**, Talent Garden (Sept – Dec 2025)
@@ -72,8 +94,10 @@ From the academy: **Spotify Mood**, mood-based music discovery ([case study](htt
 - **Full Stack Web Development**, Boolean (Sept 2024 – May 2025)
 - **3D modeling and rendering**, IED Milano (Nov 2023 – July 2024)
 
+</details>
+
 ### Elsewhere
 
-[Portfolio](https://clabstudiomilano.com/en/) · [LinkedIn](https://www.linkedin.com/in/melania-rizzuto-57a42790/) · [Instagram](https://www.instagram.com/c.labstudi0/) · [YouTube](https://www.youtube.com/@c.labstudio.milano), where in *Rifatto* I redesign a famous product in one evening · [Email](mailto:melrizzuto4@gmail.com)
+[Portfolio](https://clabstudiomilano.com/en/) · [LinkedIn](https://www.linkedin.com/in/melania-rizzuto-57a42790/) · [Instagram](https://www.instagram.com/c.labstudio.milano/) · [YouTube](https://www.youtube.com/@c.labstudio.milano), where in *Rifatto* I redesign a famous product in one evening · [Email](mailto:melrizzuto4@gmail.com)
 
-<sub>Calì approved.</sub>
+<p align="center"><sub>🐈 Calì approved.</sub></p>

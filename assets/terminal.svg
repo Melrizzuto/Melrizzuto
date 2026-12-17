@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="250" viewBox="0 0 880 250" role="img" aria-label="whoami: a designer who builds what she draws">
+  <style>
+    .t{font:500 19px ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;fill:#16130F}
+    .p{fill:#2F4BFF;font-weight:700}.c{fill:#8A8178}.k{fill:#F25AA6;font-weight:700}
+    .l{opacity:0;animation:in .01s forwards}
+    .l1{animation-delay:.4s}.l2{animation-delay:1.4s}.l3{animation-delay:2.6s}.l4{animation-delay:3.6s}.l5{animation-delay:4.8s}.l6{animation-delay:5.8s}
+    @keyframes in{to{opacity:1}}
+    .cur{animation:blink 1s steps(1) infinite}@keyframes blink{50%{opacity:0}}
+    .w{clip-path:inset(0 100% 0 0);animation:type .9s steps(28) forwards}
+    .w1{animation-delay:.4s}.w3{animation-delay:2.6s}.w5{animation-delay:4.8s}
+    @keyframes type{to{clip-path:inset(0 0 0 0)}}
+  </style>
+  <rect x="1" y="1" width="878" height="248" rx="18" fill="#FBF6EC" stroke="#16130F" stroke-width="2"/>
+  <rect x="1" y="1" width="878" height="40" rx="18" fill="#FFC21A" stroke="#16130F" stroke-width="2"/>
+  <rect x="2" y="24" width="876" height="17" fill="#FFC21A"/><line x1="1" y1="41" x2="879" y2="41" stroke="#16130F" stroke-width="2"/>
+  <circle cx="26" cy="21" r="7" fill="#F25AA6" stroke="#16130F" stroke-width="1.5"/><circle cx="48" cy="21" r="7" fill="#FBF6EC" stroke="#16130F" stroke-width="1.5"/><circle cx="70" cy="21" r="7" fill="#2F4BFF" stroke="#16130F" stroke-width="1.5"/>
+  <text x="440" y="27" text-anchor="middle" class="t" style="font-size:14px">~/melania — zsh</text>
+  <g class="t">
+    <text x="28" y="82" class="w w1"><tspan class="p">mel@c.lab</tspan> <tspan class="c">~</tspan> $ whoami</text>
+    <text x="28" y="112" class="l l2">a designer who <tspan class="k">builds what she draws</tspan></text>
+    <text x="28" y="148" class="w w3"><tspan class="p">mel@c.lab</tspan> <tspan class="c">~</tspan> $ cat path.txt</text>
+    <text x="28" y="178" class="l l4">shop windows → product design → 3D → UX/UI → code → AI</text>
+    <text x="28" y="214" class="w w5"><tspan class="p">mel@c.lab</tspan> <tspan class="c">~</tspan> $ ./step-into-my-room</text>
+    <text x="412" y="214" class="l l6"><tspan class="cur">▌</tspan></text>
+  </g>
+</svg>

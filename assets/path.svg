@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="200" viewBox="0 0 880 200" role="img" aria-label="My path: 2016 shop windows, 2023 3D at IED, 2024 code at Boolean, 2025 UX and UI at Talent Garden and Witailer, 2026 degree and c.lab studio">
+  <style>
+    .y{font:800 22px ui-sans-serif,system-ui,-apple-system,"Segoe UI",sans-serif;fill:#16130F}
+    .d{font:500 14px ui-sans-serif,system-ui,-apple-system,"Segoe UI",sans-serif;fill:#4A443D}
+    .dot{transform-box:fill-box;transform-origin:center;transform:scale(0);animation:pop .4s cubic-bezier(.3,1.6,.5,1) forwards}
+    .g2 .dot{animation-delay:.5s}.g3 .dot{animation-delay:1s}.g4 .dot{animation-delay:1.5s}.g5 .dot{animation-delay:2s}
+    @keyframes pop{to{transform:scale(1)}}
+    .line{stroke-dasharray:900;stroke-dashoffset:900;animation:draw 2.2s ease-out forwards}@keyframes draw{to{stroke-dashoffset:0}}
+  </style>
+  <rect x="1" y="1" width="878" height="198" rx="18" fill="#FBF6EC" stroke="#16130F" stroke-width="2"/>
+  <path class="line" d="M70 78 C 130 48, 195 108, 255 78 S 380 48, 440 78 S 565 108, 625 78 S 750 48, 810 78" fill="none" stroke="#16130F" stroke-width="3" stroke-linecap="round" stroke-dasharray="900"/>
+  <g class="g1"><circle class="dot" cx="70" cy="78" r="14" fill="#F25AA6" stroke="#16130F" stroke-width="2"/><text x="70" y="126" text-anchor="middle" class="y">2016</text><text x="70" y="148" text-anchor="middle" class="d">shop windows</text><text x="70" y="166" text-anchor="middle" class="d">H&amp;M · Primark</text></g>
+  <g class="g2"><circle class="dot" cx="255" cy="78" r="14" fill="#FFC21A" stroke="#16130F" stroke-width="2"/><text x="255" y="126" text-anchor="middle" class="y">2023</text><text x="255" y="148" text-anchor="middle" class="d">3D modeling</text><text x="255" y="166" text-anchor="middle" class="d">IED Milano</text></g>
+  <g class="g3"><circle class="dot" cx="440" cy="78" r="14" fill="#2F4BFF" stroke="#16130F" stroke-width="2"/><text x="440" y="126" text-anchor="middle" class="y">2024</text><text x="440" y="148" text-anchor="middle" class="d">full-stack code</text><text x="440" y="166" text-anchor="middle" class="d">Boolean</text></g>
+  <g class="g4"><circle class="dot" cx="625" cy="78" r="14" fill="#5BBF6A" stroke="#16130F" stroke-width="2"/><text x="625" y="126" text-anchor="middle" class="y">2025</text><text x="625" y="148" text-anchor="middle" class="d">UX/UI · Talent Garden</text><text x="625" y="166" text-anchor="middle" class="d">product engineer · Witailer</text></g>
+  <g class="g5"><circle class="dot" cx="810" cy="78" r="14" fill="#F25AA6" stroke="#16130F" stroke-width="2"/><text x="810" y="126" text-anchor="middle" class="y">2026</text><text x="810" y="148" text-anchor="middle" class="d">degree</text><text x="810" y="166" text-anchor="middle" class="d">c.lab studio</text></g>
+</svg>
