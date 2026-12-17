@@ -24,7 +24,7 @@ For seven years I set up shops for H&M and Primark: I decided where everything w
 
 - 🏢 Designing and building AI tools at **Witailer**
 - 🐷 Growing **[oinkonto](https://oinkonto.com)**, my app for Italian freelancers
-- 🎬 Redoing famous brands in one evening on **[Rifatto](https://www.youtube.com/@c.labstudio.milano)**
+- 🎬 Redoing famous brands over a weekend on **[Rifatto](https://www.youtube.com/@c.labstudio.milano)**
 - 🧪 Testing what happens when an app opens *inside* the AI chat
 - 🐈 Taking orders from Calì, my cat and boss
 
@@ -36,7 +36,7 @@ For seven years I set up shops for H&M and Primark: I decided where everything w
 
 ### Rifatto: brand redesigns
 
-My YouTube series: I take a real brand and redo its identity, website or product in one evening.
+My YouTube series: I take a real brand and redo its identity, website or product over a weekend.
 
 <table>
   <tr>
@@ -98,6 +98,6 @@ From the academy: **Spotify Mood**, mood-based music discovery ([case study](htt
 
 ### Elsewhere
 
-[Portfolio](https://clabstudiomilano.com/en/) · [LinkedIn](https://www.linkedin.com/in/melania-rizzuto-57a42790/) · [Instagram](https://www.instagram.com/c.labstudio.milano/) · [YouTube](https://www.youtube.com/@c.labstudio.milano), where in *Rifatto* I redesign a famous product in one evening · [Email](mailto:melrizzuto4@gmail.com)
+[Portfolio](https://clabstudiomilano.com/en/) · [LinkedIn](https://www.linkedin.com/in/melania-rizzuto-57a42790/) · [Instagram](https://www.instagram.com/c.labstudio.milano/) · [YouTube](https://www.youtube.com/@c.labstudio.milano), where in *Rifatto* I redesign a famous product over a weekend · [Email](mailto:melrizzuto4@gmail.com)
 
 <p align="center"><sub>🐈 Calì approved.</sub></p>
